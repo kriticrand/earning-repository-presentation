@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/dist/theme/black.css" id="theme">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js/plugin/highlight/monokai.css">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      <!-- Title Slide with Email (Markdown)-->
+      <section data-markdown>
+        <textarea data-template>
+          # Quarterly Earnings Report
+          #### Technical Consultant: 24f1001182@ds.study.iitm.ac.in
+          *August 15, 2025*
+        </textarea>
+        <aside class="notes">
+          Introduce yourself and mention your role in preparing this quarterly report.
+        </aside>
+      </section>
+
+      <!-- Summary with animated fragments -->
+      <section>
+        <h2>Financial Highlights</h2>
+        <ul>
+          <li class="fragment">Q2 Revenue: <strong>$28.9M</strong></li>
+          <li class="fragment">Net Profit: <strong>$5.3M</strong></li>
+          <li class="fragment">YoY Growth: <strong>12.6%</strong></li>
+        </ul>
+        <aside class="notes">
+          Use fragments to emphasize key metrics one at a time. Pause for stakeholder questions after each.
+        </aside>
+      </section>
+
+      <!-- Code Sample Slide -->
+      <section>
+        <h2>Revenue Calculation (Python Example)</h2>
+        <pre><code class="python">
+def calculate_net_profit(revenue, expenses):
+    return revenue - expenses
+
+print(calculate_net_profit(28900000, 23500000))  # Output: 5,400,000
+        </code></pre>
+        <aside class="notes">
+          Demo simple financial calculations in Python for transparency.
+        </aside>
+      </section>
+
+      <!-- Mathematical Formulas Slide -->
+      <section>
+        <h2>Key Financial Formula</h2>
+        <p>
+          Net Profit Margin: <br>
+          \( \text{Net Profit Margin} = \frac{\text{Net Profit}}{\text{Revenue}} \times 100 \)
+        </p>
+        <aside class="notes">
+          Point out the formula and discuss its impact on evaluating company performance.
+        </aside>
+      </section>
+
+      <!-- Closing Slide -->
+      <section data-markdown>
+        <textarea data-template>
+          ## Thank You!
+          Please contact **24f1001182@ds.study.iitm.ac.in** for further details.
+        </textarea>
+        <aside class="notes">
+          Wrap up and open the floor for questions.
+        </aside>
+      </section>
+    </div>
+  </div>
+
+  <!-- RevealJS dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/markdown/markdown.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/highlight/highlight.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js/plugin/math/math.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      plugins: [ RevealMarkdown, RevealHighlight, RevealMath.KaTeX ]
+    });
+  </script>
+</body>
+</html>
